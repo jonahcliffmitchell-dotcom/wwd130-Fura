@@ -1,0 +1,87 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  max-width: 1000px; /* Keeps the layout clean on large monitors */
+  margin: 0 auto;    /* Centers the page */
+  padding: 0 20px;
+}
+
+img {
+  width: 100%;
+  display: block;
+  object-fit: cover;
+  border: 1px solid #333; /* Mimics your wireframe boxes */
+}
+.site-header {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  align-items: center;
+  padding: 20px 0;
+  border-bottom: 1px solid #333;
+}
+
+.site-header a {
+  text-decoration: none;
+  color: #000;
+}
+
+/* Aligns each item to match your drawing */
+.site-header a:first-child { text-align: left; }
+.site-header .logo         { text-align: center; font-weight: bold; }
+.site-header a:last-child  { text-align: right; }
+.hero img {
+  height: 300px; /* Adjust height as needed */
+  margin-top: 20px;
+}
+
+.main-heading {
+  text-align: center;
+  padding: 25px 0;
+  border-bottom: 1px solid #333;
+}
+.intro-split {
+  display: grid;
+  grid-template-columns: 1fr 1fr; /* Two equal columns */
+  gap: 30px;
+  align-items: center;
+  padding: 40px 20px;
+}
+
+.intro-split h2 {
+  text-align: center;
+}
+.image-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr; /* Two equal columns */
+  gap: 20px;                      /* Space between the two boxes */
+  margin-bottom: 30px;
+}
+
+.image-grid img {
+  height: 250px;
+}
+.site-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  padding: 20px 0;
+  border-top: 1px solid #333;
+}
+
+.footer-links {
+  display: flex;
+  flex-direction: column; /* Stacks HOME, PROFILES, RESEARCH vertically */
+  text-align: right;
+  gap: 5px;
+}
+
+.footer-links a {
+  text-decoration: none;
+  color: #000;
+  font-size: 0.9rem;
+}
